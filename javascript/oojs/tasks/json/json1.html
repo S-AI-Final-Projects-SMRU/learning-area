@@ -2,28 +2,74 @@
 <html lang="en-US">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>JSON: Task 1</title>
     <link rel="stylesheet" href="../styles.css" />
     <style>
-      * {
+      *,
+      *::before,
+      *::after {
         box-sizing: border-box;
+      }
+
+      html,
+      body {
+        max-width: 100%;
+        margin: 0;
+        padding: 0.75rem;
+        overflow-x: hidden;
       }
 
       p {
         color: purple;
         margin: 0.5em 0;
       }
+
+      /* Preserve intentionally scrollable demonstration area */
+      .preview {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        overflow-y: auto;
+      }
+
+      /* Prevent code editor from overflowing 360px while keeping code scrollable */
+      textarea.playable {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: 220px;
+        overflow-x: auto;
+        resize: vertical;
+      }
+
+      /* Prevent #reset button from clipping or overflowing */
+      .playable-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        width: 100%;
+        max-width: 100%;
+        margin-top: 0.75rem;
+      }
+
+      #reset {
+        max-width: 100%;
+        min-height: 36px;
+        padding: 0.4rem 0.9rem;
+        white-space: normal;
+      }
     </style>
   </head>
 
   <body>
-    <section class="preview">
+    <section class="preview" aria-label="Live preview output">
 
 
 
     </section>
 
-    <textarea class="playable playable-js" style="height: 220px;">
+    <textarea class="playable playable-js" aria-label="Editable JavaScript code">
 const section = document.querySelector('section');
 
 let para1 = document.createElement('p');
@@ -34,22 +80,21 @@ const requestURL = 'https://mdn.github.io/learning-area/javascript/oojs/tasks/js
 
 fetch(requestURL)
   .then(response => response.text())
-  .then(text => displayCatInfo(text))
+  .then(text => displayCatInfo(text));
 
 function displayCatInfo(catString) {
   let total = 0;
   let male = 0;
 
-// Add your code here
+  // Add your code here
 
-// Don't edit the code below here!
+  // Don't edit the code below here!
 
   para1.textContent = motherInfo;
   para2.textContent = kittenInfo;
+  section.appendChild(para1);
+  section.appendChild(para2);
 }
-
-section.appendChild(para1);
-section.appendChild(para2);
     </textarea>
 
     <div class="playable-buttons">
