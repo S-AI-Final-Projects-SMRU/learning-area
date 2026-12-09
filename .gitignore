@@ -1,1 +1,4 @@
 *.DS_Store
+rules.md
+node_modules/
+node_modules/
