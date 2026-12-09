@@ -1,0 +1,10 @@
+TEST FAILED: AssertionError [ERR_ASSERTION]: Expected <meta name="viewport"> for responsive layout
+    at checkViewport (file:///Users/yuvrajpatel/Desktop/snai%20final%20project/learning-area/tests/course/r18-t002.mjs:123:12)
+    at async run (file:///Users/yuvrajpatel/Desktop/snai%20final%20project/learning-area/tests/course/r18-t002.mjs:200:45) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

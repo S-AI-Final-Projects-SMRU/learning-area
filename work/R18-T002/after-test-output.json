@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "url": "/javascript/oojs/tasks/json/json1.html",
+  "viewports": {
+    "360x800": {
+      "hasViewportMeta": true,
+      "innerWidth": 360,
+      "docScrollWidth": 360,
+      "bodyScrollWidth": 360,
+      "preview": {
+        "left": 0,
+        "right": 324,
+        "top": 0,
+        "bottom": 60.39,
+        "width": 324,
+        "height": 60.39,
+        "scrollWidth": 322,
+        "clientWidth": 322
+      },
+      "textarea": {
+        "left": 0,
+        "right": 324,
+        "top": 70.39,
+        "bottom": 290.39,
+        "width": 324,
+        "height": 220,
+        "scrollWidth": 318,
+        "clientWidth": 318
+      },
+      "reset": {
+        "left": 263.17,
+        "right": 314,
+        "top": 307.39,
+        "bottom": 328.39,
+        "width": 50.83,
+        "height": 21,
+        "scrollWidth": 47,
+        "clientWidth": 47
+      },
+      "previewText": "The mother cats are called"
+    },
+    "1280x800": {
+      "hasViewportMeta": true,
+      "innerWidth": 1280,
+      "docScrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "preview": {
+        "left": 0,
+        "right": 700,
+        "top": 0,
+        "bottom": 60.39,
+        "width": 700,
+        "height": 60.39,
+        "scrollWidth": 698,
+        "clientWidth": 698
+      },
+      "textarea": {
+        "left": 0,
+        "right": 700,
+        "top": 70.39,
+        "bottom": 290.39,
+        "width": 700,
+        "height": 220,
+        "scrollWidth": 694,
+        "clientWidth": 694
+      },
+      "reset": {
+        "left": 639.17,
+        "right": 690,
+        "top": 307.39,
+        "bottom": 328.39,
+        "width": 50.83,
+        "height": 21,
+        "scrollWidth": 47,
+        "clientWidth": 47
+      },
+      "previewText": "The mother cats are called"
+    }
+  }
+}
