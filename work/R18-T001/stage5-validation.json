@@ -1,0 +1,127 @@
+{
+  "startedAt": "2026-12-09T01:22:23.557Z",
+  "cases": [
+    {
+      "name": "success",
+      "command": [
+        "/opt/homebrew/Cellar/node/26.9.0/bin/node",
+        "/Users/yuvrajpatel/learning-area/tests/course/r18-t001.mjs"
+      ],
+      "cwd": "/Users/yuvrajpatel/learning-area",
+      "expectedStatus": 0,
+      "actualStatus": 0,
+      "signal": null,
+      "expectedMessage": "PASS R18-T001",
+      "port": 61586,
+      "browserPid": 19124,
+      "serverPortClosed": true,
+      "browserPidGone": true
+    },
+    {
+      "name": "different-cwd",
+      "command": [
+        "/opt/homebrew/Cellar/node/26.9.0/bin/node",
+        "/Users/yuvrajpatel/learning-area/tests/course/r18-t001.mjs"
+      ],
+      "cwd": "/Users/yuvrajpatel/learning-area/tests/course",
+      "expectedStatus": 0,
+      "actualStatus": 0,
+      "signal": null,
+      "expectedMessage": "PASS R18-T001",
+      "port": 61597,
+      "browserPid": 19134,
+      "serverPortClosed": true,
+      "browserPidGone": true
+    },
+    {
+      "name": "controlled-assertion",
+      "command": [
+        "/opt/homebrew/Cellar/node/26.9.0/bin/node",
+        "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/controlled-assertion/tests/course/r18-t001.mjs"
+      ],
+      "cwd": "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/controlled-assertion",
+      "expectedStatus": 1,
+      "actualStatus": 1,
+      "signal": null,
+      "expectedMessage": "Controlled failure after behavioral checks",
+      "port": 61607,
+      "browserPid": 19146,
+      "serverPortClosed": true,
+      "browserPidGone": true
+    },
+    {
+      "name": "page-error",
+      "command": [
+        "/opt/homebrew/Cellar/node/26.9.0/bin/node",
+        "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/page-error/tests/course/r18-t001.mjs"
+      ],
+      "cwd": "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/page-error",
+      "expectedStatus": 1,
+      "actualStatus": 1,
+      "signal": null,
+      "expectedMessage": "FAIL unexpected page errors:",
+      "port": 61617,
+      "browserPid": 19156,
+      "serverPortClosed": true,
+      "browserPidGone": true
+    },
+    {
+      "name": "stale-aria",
+      "command": [
+        "/opt/homebrew/Cellar/node/26.9.0/bin/node",
+        "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/stale-aria/tests/course/r18-t001.mjs"
+      ],
+      "cwd": "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/stale-aria",
+      "expectedStatus": 1,
+      "actualStatus": 1,
+      "signal": null,
+      "expectedMessage": "Expanded attribute agrees with expected state",
+      "port": 61626,
+      "browserPid": 19167,
+      "serverPortClosed": true,
+      "browserPidGone": true
+    },
+    {
+      "name": "original-main",
+      "command": [
+        "/opt/homebrew/Cellar/node/26.9.0/bin/node",
+        "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/original-main/tests/course/r18-t001.mjs"
+      ],
+      "cwd": "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/original-main",
+      "expectedStatus": 1,
+      "actualStatus": 1,
+      "signal": null,
+      "expectedMessage": "Authored focus width",
+      "port": 61635,
+      "browserPid": 19192,
+      "serverPortClosed": true,
+      "browserPidGone": true
+    },
+    {
+      "name": "original-html",
+      "command": [
+        "/opt/homebrew/Cellar/node/26.9.0/bin/node",
+        "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/original-html/tests/course/r18-t001.mjs"
+      ],
+      "cwd": "/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/original-html",
+      "expectedStatus": 1,
+      "actualStatus": 1,
+      "signal": null,
+      "expectedMessage": "Audio traversal must reach the comments button",
+      "port": 61644,
+      "browserPid": 19207,
+      "serverPortClosed": true,
+      "browserPidGone": true
+    }
+  ],
+  "before": {
+    "index.html": "01d7ab312e7b0d3efb69b7dae25d5e32781100e72026de7397288f4f83905e7f",
+    "main.js": "28cad2bdf06bb34784386d5538d74a1b0d79a568cbd52dfd51fa3ebf4dcfed59",
+    "style.css": "1fab87d07b04a197d7994c8656563005b2fff891b0fbafb076ed564d34e8e8fa"
+  },
+  "after": {
+    "index.html": "01d7ab312e7b0d3efb69b7dae25d5e32781100e72026de7397288f4f83905e7f",
+    "main.js": "28cad2bdf06bb34784386d5538d74a1b0d79a568cbd52dfd51fa3ebf4dcfed59",
+    "style.css": "1fab87d07b04a197d7994c8656563005b2fff891b0fbafb076ed564d34e8e8fa"
+  }
+}

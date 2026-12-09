@@ -16,6 +16,13 @@ body {
   margin: 0 auto;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid black;
+  outline-offset: 3px;
+}
+
 /* || typography */
 
 font[size="7"], font[size="6"], font[size="5"] {

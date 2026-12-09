@@ -1,0 +1,405 @@
+{
+  "phase": "after-css",
+  "recordedAt": "2026-12-09T01:06:30.467Z",
+  "versions": {
+    "node": "v26.9.0",
+    "playwright": "1.58.2",
+    "platform": "darwin",
+    "architecture": "arm64",
+    "chromium": "159.0.8154.6"
+  },
+  "baselineCommit": "21973263ba859ff3477919087b488157f9d618a6",
+  "htmlOnlyCommit": "3e1f89fbd72cef1c0c67c76d153339a8ec13a8f5",
+  "environment": {
+    "headless": true,
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "externalFonts": "External requests fulfilled empty to isolate local behavior; browser fallback fonts used consistently.",
+    "manualTesting": "No human-operated browser testing claimed."
+  },
+  "states": [
+    {
+      "name": "html-js-css",
+      "initial": {
+        "tag": "BUTTON",
+        "text": "Show comments",
+        "expanded": "false",
+        "display": "none"
+      },
+      "traversal": [
+        {
+          "tag": "A",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "Home",
+          "focusVisible": true,
+          "outline": "3px solid rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "3px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 180,
+            "y": 84.234375,
+            "width": 60,
+            "height": 30
+          }
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "Our team",
+          "focusVisible": true,
+          "outline": "3px solid rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "3px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 321.390625,
+            "y": 84.234375,
+            "width": 105.21875,
+            "height": 30
+          }
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "Projects",
+          "focusVisible": true,
+          "outline": "3px solid rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "3px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 484.65625,
+            "y": 84.234375,
+            "width": 106.6875,
+            "height": 30
+          }
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "Blog",
+          "focusVisible": true,
+          "outline": "3px solid rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "3px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 674.203125,
+            "y": 84.234375,
+            "width": 55.578125,
+            "height": 30
+          }
+        },
+        {
+          "tag": "INPUT",
+          "id": "",
+          "className": "",
+          "type": "search",
+          "text": "",
+          "focusVisible": true,
+          "outline": "3px solid rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "3px",
+          "boxShadow": "none",
+          "background": "rgb(255, 255, 255)",
+          "rect": {
+            "x": 804,
+            "y": 83.234375,
+            "width": 231.5,
+            "height": 32
+          }
+        },
+        {
+          "tag": "INPUT",
+          "id": "",
+          "className": "",
+          "type": "submit",
+          "text": "",
+          "focusVisible": true,
+          "outline": "3px solid rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "3px",
+          "boxShadow": "none",
+          "background": "rgb(51, 51, 51)",
+          "rect": {
+            "x": 1045.5,
+            "y": 83.234375,
+            "width": 86.5,
+            "height": 32
+          }
+        },
+        {
+          "tag": "AUDIO",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "It looks like your browser doesn't support HTML5 audio players.",
+          "focusVisible": true,
+          "outline": "1px auto rgb(0, 95, 204)",
+          "outlineWidth": "1px",
+          "outlineStyle": "auto",
+          "outlineColor": "rgb(0, 95, 204)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 227.28125,
+            "y": 596.46875,
+            "width": 500,
+            "height": 54
+          }
+        },
+        {
+          "tag": "AUDIO",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "It looks like your browser doesn't support HTML5 audio players.",
+          "focusVisible": false,
+          "outline": "3px none rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "none",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 227.28125,
+            "y": 596.46875,
+            "width": 500,
+            "height": 54
+          }
+        },
+        {
+          "tag": "AUDIO",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "It looks like your browser doesn't support HTML5 audio players.",
+          "focusVisible": false,
+          "outline": "3px none rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "none",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 227.28125,
+            "y": 596.46875,
+            "width": 500,
+            "height": 54
+          }
+        },
+        {
+          "tag": "AUDIO",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "It looks like your browser doesn't support HTML5 audio players.",
+          "focusVisible": false,
+          "outline": "3px none rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "none",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 227.28125,
+            "y": 596.46875,
+            "width": 500,
+            "height": 54
+          }
+        },
+        {
+          "tag": "AUDIO",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "It looks like your browser doesn't support HTML5 audio players.",
+          "focusVisible": false,
+          "outline": "3px none rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "none",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 227.28125,
+            "y": 596.46875,
+            "width": 500,
+            "height": 54
+          }
+        },
+        {
+          "tag": "AUDIO",
+          "id": "",
+          "className": "",
+          "type": null,
+          "text": "It looks like your browser doesn't support HTML5 audio players.",
+          "focusVisible": false,
+          "outline": "3px none rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "none",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "0px",
+          "boxShadow": "none",
+          "background": "rgba(0, 0, 0, 0)",
+          "rect": {
+            "x": 227.28125,
+            "y": 596.46875,
+            "width": 500,
+            "height": 54
+          }
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "className": "show-hide",
+          "type": "button",
+          "text": "Show comments",
+          "focusVisible": true,
+          "outline": "3px solid rgb(0, 0, 0)",
+          "outlineWidth": "3px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(0, 0, 0)",
+          "outlineOffset": "3px",
+          "boxShadow": "none",
+          "background": "rgb(51, 51, 51)",
+          "rect": {
+            "x": 168,
+            "y": 760.46875,
+            "width": 150,
+            "height": 34
+          }
+        }
+      ],
+      "keyboard": [
+        {
+          "key": "Enter",
+          "tag": "BUTTON",
+          "text": "Hide comments",
+          "expanded": "true",
+          "display": "block"
+        },
+        {
+          "key": "Space",
+          "tag": "BUTTON",
+          "text": "Show comments",
+          "expanded": "false",
+          "display": "none"
+        },
+        {
+          "key": "Enter",
+          "tag": "BUTTON",
+          "text": "Hide comments",
+          "expanded": "true",
+          "display": "block"
+        },
+        {
+          "key": "Space",
+          "tag": "BUTTON",
+          "text": "Show comments",
+          "expanded": "false",
+          "display": "none"
+        }
+      ],
+      "errors": [],
+      "toggleReachedByTab": true,
+      "nameFocus": {
+        "tag": "INPUT",
+        "id": "name",
+        "className": "",
+        "type": "text",
+        "text": "",
+        "focusVisible": true,
+        "outline": "3px solid rgb(0, 0, 0)",
+        "outlineWidth": "3px",
+        "outlineStyle": "solid",
+        "outlineColor": "rgb(0, 0, 0)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "background": "rgb(255, 255, 255)",
+        "rect": {
+          "x": 343.140625,
+          "y": 825.46875,
+          "width": 413.4375,
+          "height": 38
+        }
+      },
+      "commentFocus": {
+        "tag": "INPUT",
+        "id": "comment",
+        "className": "",
+        "type": "text",
+        "text": "",
+        "focusVisible": true,
+        "outline": "3px solid rgb(0, 0, 0)",
+        "outlineWidth": "3px",
+        "outlineStyle": "solid",
+        "outlineColor": "rgb(0, 0, 0)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "background": "rgb(255, 255, 255)",
+        "rect": {
+          "x": 343.140625,
+          "y": 862.46875,
+          "width": 413.4375,
+          "height": 38
+        }
+      },
+      "submitFocus": {
+        "tag": "INPUT",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "text": "",
+        "focusVisible": true,
+        "outline": "3px solid rgb(0, 0, 0)",
+        "outlineWidth": "3px",
+        "outlineStyle": "solid",
+        "outlineColor": "rgb(0, 0, 0)",
+        "outlineOffset": "3px",
+        "boxShadow": "none",
+        "background": "rgb(51, 51, 51)",
+        "rect": {
+          "x": 384.5,
+          "y": 657.46875,
+          "width": 185.5625,
+          "height": 34
+        }
+      },
+      "submission": "PASS: one comment appended with exact input text; fields cleared",
+      "positiveTabindexCount": 0
+    }
+  ]
+}

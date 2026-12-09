@@ -1,0 +1,10 @@
+{
+  "name": "learning-area-course-checks",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
+}

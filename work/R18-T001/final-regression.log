@@ -1,0 +1,9 @@
+RESOURCE server 62370
+RESOURCE browser 21384
+VERSIONS {"node":"v26.9.0","playwright":"1.58.2","chromium":"145.0.7632.6"}
+PASS navigation: four links activated by Enter; search Go submits q=bear facts.
+PASS audio: keyboard play/pause; 6 native Tab stops before comments. Internal seek/volume/menu activation is outside this check.
+PASS comments: Enter/Space state and layout; logical form order; exactly one comment; cleared fields. INPUTS {"name":"Yuvraj","comment":"R18-T001 keyboard regression <b>plain text</b>"}
+PASS related links, reverse Tab order, collapsed form skipped, visible computed focus, no positive tabindex.
+CLEANUP {"serverClosed":true,"browserClosed":true,"pageErrors":[]}
+PASS R18-T001

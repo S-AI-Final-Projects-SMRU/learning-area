@@ -1,0 +1,97 @@
+R18-T001 historical Stage 5 validation outputs, consolidated verbatim from saved logs.
+Not newly executed during finalization. Expected/actual exit statuses and independent probes are in stage5-validation.json.
+
+=== success | expected exit 0 | actual exit 0 | signal None ===
+RESOURCE server 61586
+RESOURCE browser 19124
+VERSIONS {"node":"v26.9.0","playwright":"1.58.2","chromium":"145.0.7632.6"}
+PASS navigation: four links activated by Enter; search Go submits q=bear facts.
+PASS audio: keyboard play/pause; 6 native Tab stops before comments. Internal seek/volume/menu activation is outside this check.
+PASS comments: Enter/Space state and layout; logical form order; exactly one comment; cleared fields. INPUTS {"name":"Yuvraj","comment":"R18-T001 keyboard regression <b>plain text</b>"}
+PASS related links, reverse Tab order, collapsed form skipped, visible computed focus, no positive tabindex.
+CLEANUP {"serverClosed":true,"browserClosed":true,"pageErrors":[]}
+PASS R18-T001
+
+=== different-cwd | expected exit 0 | actual exit 0 | signal None ===
+RESOURCE server 61597
+RESOURCE browser 19134
+VERSIONS {"node":"v26.9.0","playwright":"1.58.2","chromium":"145.0.7632.6"}
+PASS navigation: four links activated by Enter; search Go submits q=bear facts.
+PASS audio: keyboard play/pause; 6 native Tab stops before comments. Internal seek/volume/menu activation is outside this check.
+PASS comments: Enter/Space state and layout; logical form order; exactly one comment; cleared fields. INPUTS {"name":"Yuvraj","comment":"R18-T001 keyboard regression <b>plain text</b>"}
+PASS related links, reverse Tab order, collapsed form skipped, visible computed focus, no positive tabindex.
+CLEANUP {"serverClosed":true,"browserClosed":true,"pageErrors":[]}
+PASS R18-T001
+
+=== controlled-assertion | expected exit 1 | actual exit 1 | signal None ===
+RESOURCE server 61607
+RESOURCE browser 19146
+VERSIONS {"node":"v26.9.0","playwright":"1.58.2","chromium":"145.0.7632.6"}
+PASS navigation: four links activated by Enter; search Go submits q=bear facts.
+PASS audio: keyboard play/pause; 6 native Tab stops before comments. Internal seek/volume/menu activation is outside this check.
+PASS comments: Enter/Space state and layout; logical form order; exactly one comment; cleared fields. INPUTS {"name":"Yuvraj","comment":"R18-T001 keyboard regression <b>plain text</b>"}
+FAIL R18-T001: AssertionError [ERR_ASSERTION]: Controlled failure after behavioral checks
+    at file:///private/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/controlled-assertion/tests/course/r18-t001.mjs:192:10
+CLEANUP {"serverClosed":true,"browserClosed":true,"pageErrors":[]}
+
+=== page-error | expected exit 1 | actual exit 1 | signal None ===
+RESOURCE server 61617
+RESOURCE browser 19156
+VERSIONS {"node":"v26.9.0","playwright":"1.58.2","chromium":"145.0.7632.6"}
+PASS navigation: four links activated by Enter; search Go submits q=bear facts.
+PASS audio: keyboard play/pause; 6 native Tab stops before comments. Internal seek/volume/menu activation is outside this check.
+PASS comments: Enter/Space state and layout; logical form order; exactly one comment; cleared fields. INPUTS {"name":"Yuvraj","comment":"R18-T001 keyboard regression <b>plain text</b>"}
+PASS related links, reverse Tab order, collapsed form skipped, visible computed focus, no positive tabindex.
+FAIL unexpected page errors: ["Injected unexpected page error","Injected unexpected page error","Injected unexpected page error"]
+CLEANUP {"serverClosed":true,"browserClosed":true,"pageErrors":["Injected unexpected page error","Injected unexpected page error","Injected unexpected page error"]}
+
+=== stale-aria | expected exit 1 | actual exit 1 | signal None ===
+RESOURCE server 61626
+RESOURCE browser 19167
+VERSIONS {"node":"v26.9.0","playwright":"1.58.2","chromium":"145.0.7632.6"}
+PASS navigation: four links activated by Enter; search Go submits q=bear facts.
+PASS audio: keyboard play/pause; 6 native Tab stops before comments. Internal seek/volume/menu activation is outside this check.
+FAIL R18-T001: AssertionError [ERR_ASSERTION]: Expanded attribute agrees with expected state
+
+'false' !== 'true'
+
+    at expanded (file:///private/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/stale-aria/tests/course/r18-t001.mjs:80:12)
+    at async file:///private/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/stale-aria/tests/course/r18-t001.mjs:151:5
+CLEANUP {"serverClosed":true,"browserClosed":true,"pageErrors":[]}
+
+=== original-main | expected exit 1 | actual exit 1 | signal None ===
+RESOURCE server 61635
+RESOURCE browser 19192
+VERSIONS {"node":"v26.9.0","playwright":"1.58.2","chromium":"145.0.7632.6"}
+FAIL R18-T001: AssertionError [ERR_ASSERTION]: Authored focus width: .nav li:nth-child(1) a
+
+1 !== 3
+
+    at focused (file:///private/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/original-main/tests/course/r18-t001.mjs:70:14)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9)
+    at async tabTo (file:///private/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/original-main/tests/course/r18-t001.mjs:77:5)
+    at async file:///private/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/original-main/tests/course/r18-t001.mjs:106:5
+CLEANUP {"serverClosed":true,"browserClosed":true,"pageErrors":[]}
+
+=== original-html | expected exit 1 | actual exit 1 | signal None ===
+RESOURCE server 61644
+RESOURCE browser 19207
+VERSIONS {"node":"v26.9.0","playwright":"1.58.2","chromium":"145.0.7632.6"}
+PASS navigation: four links activated by Enter; search Go submits q=bear facts.
+FAIL R18-T001: AssertionError [ERR_ASSERTION]: Audio traversal must reach the comments button before later controls
+
+'A' !== 'AUDIO'
+
+    at file:///private/var/folders/w1/pw8g4pjs7c7gplh_w_5hb1s00000gn/T/r18-t001-validation-001g1W/original-html/tests/course/r18-t001.mjs:140:12
+CLEANUP {"serverClosed":true,"browserClosed":true,"pageErrors":[]}
+
+=== Independent validation helper actual stdout (historical; helper exit 0) ===
+PASS success: exit 0; server port closed; browser PID gone.
+PASS different-cwd: exit 0; server port closed; browser PID gone.
+PASS controlled-assertion: exit 1; server port closed; browser PID gone.
+PASS page-error: exit 1; server port closed; browser PID gone.
+PASS stale-aria: exit 1; server port closed; browser PID gone.
+PASS original-main: exit 1; server port closed; browser PID gone.
+PASS original-html: exit 1; server port closed; browser PID gone.
+PASS working HTML, JavaScript, and CSS hashes unchanged.
