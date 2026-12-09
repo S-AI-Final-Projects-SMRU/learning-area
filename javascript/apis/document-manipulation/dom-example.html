@@ -4,11 +4,73 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Simple DOM example</title>
+    <style>
+      .asset-fallback {
+        border: 1px solid #b91c1c;
+        background-color: #fef2f2;
+        color: #7f1d1d;
+        padding: 12px 16px;
+        max-width: 520px;
+        border-radius: 4px;
+        font-family: sans-serif;
+      }
+      .asset-fallback p {
+        margin: 0 0 8px;
+      }
+      .asset-retry {
+        padding: 6px 12px;
+        cursor: pointer;
+      }
+    </style>
   </head>
   <body>
       <section>
         <img src="dinosaur.png" alt="A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.">
+        <div class="asset-fallback" role="status" hidden>
+          <p class="asset-fallback-message"></p>
+          <button type="button" class="asset-retry">Retry image</button>
+        </div>
         <p>Here we will add a link to the <a href="https://www.mozilla.org/">Mozilla homepage</a></p>
       </section>
+      <script>
+        (function () {
+          const img = document.querySelector('section img');
+          const fallback = document.querySelector('.asset-fallback');
+          const message = document.querySelector('.asset-fallback-message');
+          const retryBtn = document.querySelector('.asset-retry');
+          if (!img || !fallback || !message || !retryBtn) return;
+
+          const baseSrc = img.getAttribute('src') || 'dinosaur.png';
+
+          function showFallback() {
+            img.hidden = true;
+            message.textContent = 'Image unavailable (' + baseSrc + '): ' + (img.alt || 'Dinosaur illustration');
+            fallback.hidden = false;
+          }
+
+          function showImage() {
+            if (img.naturalWidth > 0) {
+              img.hidden = false;
+              fallback.hidden = true;
+            }
+          }
+
+          img.addEventListener('error', showFallback);
+          img.addEventListener('load', showImage);
+
+          retryBtn.addEventListener('click', function () {
+            const sep = baseSrc.includes('?') ? '&' : '?';
+            img.src = baseSrc + sep + 'retry=' + Date.now();
+          });
+
+          if (img.complete) {
+            if (img.naturalWidth === 0) {
+              showFallback();
+            } else {
+              showImage();
+            }
+          }
+        })();
+      </script>
   </body>
 </html>
