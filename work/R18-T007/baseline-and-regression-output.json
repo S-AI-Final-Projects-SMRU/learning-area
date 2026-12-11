@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "url": "/javascript/introduction-to-js-1/troubleshooting/number-game-errors.html",
+  "documentedPageErrors": [
+    "guessSubmit.addeventListener is not a function"
+  ],
+  "dom": {
+    "heading": "Number guessing game",
+    "guessFieldLabelCount": 1,
+    "guessFieldDisabled": false,
+    "guessSubmitValue": "Submit guess",
+    "guessSubmitDisabled": false,
+    "guessFieldRect": {
+      "left": 427.63,
+      "right": 580.63,
+      "top": 131.88,
+      "bottom": 152.88,
+      "width": 153,
+      "height": 21
+    },
+    "guessSubmitRect": {
+      "left": 585.08,
+      "right": 681.84,
+      "top": 131.88,
+      "bottom": 152.88,
+      "width": 96.77,
+      "height": 21
+    },
+    "innerWidth": 1280,
+    "docScrollWidth": 1280
+  },
+  "resultStateAfterSubmit": {
+    "guesses": "",
+    "lastResult": "",
+    "lowOrHi": ""
+  }
+}
