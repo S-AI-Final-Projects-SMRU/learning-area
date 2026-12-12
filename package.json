@@ -3,15 +3,6 @@
   "version": "1.0.0",
   "description": "Welcome to the GitHub repository for the [MDN Learning Area](https://developer.mozilla.org/en-US/Learn).",
   "main": "index.js",
-  "directories": {
-    "test": "tests"
-  },
-  "dependencies": {
-    "playwright-core": "^1.65.2"
-  },
-  "devDependencies": {
-    "playwright": "^1.66.0"
-  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -26,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/yuvrajpatelair/learning-area/issues"
   },
-  "homepage": "https://github.com/yuvrajpatelair/learning-area#readme"
+  "homepage": "https://github.com/yuvrajpatelair/learning-area#readme",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
 }
