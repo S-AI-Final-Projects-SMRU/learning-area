@@ -1,0 +1,194 @@
+{
+  "status": "PASS",
+  "url": "/javascript/asynchronous/sequencing-animations/start/index.html",
+  "scenarios": {
+    "360x800_no-preference": {
+      "prefersReducedMotionMatch": false,
+      "activeAnimationsCount": 0,
+      "containerDisplay": "grid",
+      "imgs": [
+        {
+          "id": "alice1",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 114.66,
+          "height": 114.66,
+          "top": 8,
+          "left": 8
+        },
+        {
+          "id": "alice2",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 114.67,
+          "height": 114.67,
+          "top": 122.66,
+          "left": 122.66
+        },
+        {
+          "id": "alice3",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 114.67,
+          "height": 114.67,
+          "top": 237.33,
+          "left": 237.33
+        }
+      ],
+      "positiveTabIndex": 0,
+      "focusProbe": {
+        "id": "r18-focus-probe",
+        "matchesFocusVisible": true,
+        "outlineStyle": "auto",
+        "outlineWidth": 1
+      }
+    },
+    "360x800_reduce": {
+      "prefersReducedMotionMatch": true,
+      "activeAnimationsCount": 0,
+      "containerDisplay": "grid",
+      "imgs": [
+        {
+          "id": "alice1",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 114.66,
+          "height": 114.66,
+          "top": 8,
+          "left": 8
+        },
+        {
+          "id": "alice2",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 114.67,
+          "height": 114.67,
+          "top": 122.66,
+          "left": 122.66
+        },
+        {
+          "id": "alice3",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 114.67,
+          "height": 114.67,
+          "top": 237.33,
+          "left": 237.33
+        }
+      ],
+      "positiveTabIndex": 0,
+      "focusProbe": {
+        "id": "r18-focus-probe",
+        "matchesFocusVisible": true,
+        "outlineStyle": "auto",
+        "outlineWidth": 1
+      }
+    },
+    "1280x800_no-preference": {
+      "prefersReducedMotionMatch": false,
+      "activeAnimationsCount": 0,
+      "containerDisplay": "grid",
+      "imgs": [
+        {
+          "id": "alice1",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 240,
+          "height": 240,
+          "top": 8,
+          "left": 280
+        },
+        {
+          "id": "alice2",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 240,
+          "height": 240,
+          "top": 248,
+          "left": 520
+        },
+        {
+          "id": "alice3",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 240,
+          "height": 240,
+          "top": 488,
+          "left": 760
+        }
+      ],
+      "positiveTabIndex": 0,
+      "focusProbe": {
+        "id": "r18-focus-probe",
+        "matchesFocusVisible": true,
+        "outlineStyle": "auto",
+        "outlineWidth": 1
+      }
+    },
+    "1280x800_reduce": {
+      "prefersReducedMotionMatch": true,
+      "activeAnimationsCount": 0,
+      "containerDisplay": "grid",
+      "imgs": [
+        {
+          "id": "alice1",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 240,
+          "height": 240,
+          "top": 8,
+          "left": 280
+        },
+        {
+          "id": "alice2",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 240,
+          "height": 240,
+          "top": 248,
+          "left": 520
+        },
+        {
+          "id": "alice3",
+          "complete": true,
+          "naturalWidth": 150,
+          "alt": "silhouette of crouching long haired character in dress and short boots",
+          "role": "img",
+          "width": 240,
+          "height": 240,
+          "top": 488,
+          "left": 760
+        }
+      ],
+      "positiveTabIndex": 0,
+      "focusProbe": {
+        "id": "r18-focus-probe",
+        "matchesFocusVisible": true,
+        "outlineStyle": "auto",
+        "outlineWidth": 1
+      }
+    }
+  }
+}
