@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "url": "/javascript/oojs/json/heroes.html",
+  "correctState": {
+    "title": "Our superheroes",
+    "hasHeader": true,
+    "hasSection": true,
+    "bodyWidth": 800,
+    "bodyMarginLeft": 240,
+    "bodyMarginRight": 240,
+    "innerWidth": 1280,
+    "docScrollWidth": 1280
+  },
+  "mutatedFixtureRejected": true,
+  "mutationFailureReason": "Expected body width 800px from style.css, got 2000px\n\n2000 !== 800\n"
+}
