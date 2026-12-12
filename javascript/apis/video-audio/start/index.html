@@ -11,8 +11,11 @@
       <video controls>
         <source src="video/sintel-short.mp4" type="video/mp4" />
         <source src="video/sintel-short.webm" type="video/webm" />
-        <!-- fallback content here -->
+        <p>Your browser doesn't support HTML video. Here is a <a href="video/sintel-short.mp4">link to the video</a> instead.</p>
       </video>
+      <div class="video-fallback" role="status" hidden>
+        Your browser cannot play this HTML5 video format. <a href="video/sintel-short.mp4">Download Sintel (MP4)</a>.
+      </div>
       <div class="controls">
         <button class="play" data-icon="P" aria-label="play pause toggle"></button>
         <button class="stop" data-icon="S" aria-label="stop"></button>
@@ -25,6 +28,24 @@
       </div>
     </div>
     <p>Sintel &copy; copyright Blender Foundation | <a href="https://studio.blender.org/films/sintel/">studio.blender.org/films/sintel/</a>.</p>
+    <script>
+      (function () {
+        const video = document.querySelector('video');
+        const fallback = document.querySelector('.video-fallback');
+        const buttons = document.querySelectorAll('.controls button');
+        const supportsVideo =
+          video &&
+          typeof video.canPlayType === 'function' &&
+          Boolean(video.canPlayType('video/mp4') || video.canPlayType('video/webm'));
+
+        if (!supportsVideo) {
+          if (fallback) fallback.hidden = false;
+          buttons.forEach((btn) => {
+            btn.disabled = true;
+          });
+        }
+      })();
+    </script>
     <script src="custom-player.js"></script>
   </body>
 </html>

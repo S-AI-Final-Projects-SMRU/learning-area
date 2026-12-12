@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "url": "/javascript/apis/video-audio/start/index.html",
+  "featurePresent": {
+    "hasVideo": true,
+    "hasControlsAttr": true,
+    "sourcesCount": 2,
+    "videoInnerFallbackLink": true,
+    "buttonsCount": 4,
+    "disabledButtonsCount": 0,
+    "copyrightHref": "https://studio.blender.org/films/sintel/",
+    "fallbackVisible": false
+  },
+  "featureAbsent": {
+    "buttonsCount": 4,
+    "disabledButtonsCount": 4,
+    "fallbackExists": true,
+    "fallbackVisible": true,
+    "fallbackRole": "status",
+    "fallbackText": "Your browser cannot play this HTML5 video format. Download Sintel (MP4).",
+    "fallbackDownloadLink": true
+  }
+}
