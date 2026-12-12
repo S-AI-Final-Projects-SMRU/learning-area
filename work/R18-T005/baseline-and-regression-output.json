@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "url": "/html/forms/your-first-HTML-form/first-form.html",
+  "context1": {
+    "domState": {
+      "action": "/my-handling-form-page",
+      "method": "post",
+      "name": {
+        "tag": "input",
+        "type": "text",
+        "name": "user_name",
+        "labelCount": 1,
+        "width": 153,
+        "height": 21,
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px"
+      },
+      "mail": {
+        "tag": "input",
+        "type": "email",
+        "name": "user_mail",
+        "labelCount": 1,
+        "width": 153,
+        "height": 21,
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px"
+      },
+      "msg": {
+        "tag": "textarea",
+        "type": null,
+        "name": "user_message",
+        "labelCount": 1,
+        "width": 182,
+        "height": 36,
+        "fontFamily": "monospace",
+        "fontSize": "13.3333px"
+      },
+      "submitButtonText": "Send your message"
+    },
+    "submittedBody": "user_name=Ada+Lovelace&user_mail=ada%40example.com&user_message=Hello+from+R18-T005"
+  },
+  "context2": {
+    "domState": {
+      "action": "/my-handling-form-page",
+      "method": "post",
+      "name": {
+        "tag": "input",
+        "type": "text",
+        "name": "user_name",
+        "labelCount": 1,
+        "width": 153,
+        "height": 21,
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px"
+      },
+      "mail": {
+        "tag": "input",
+        "type": "email",
+        "name": "user_mail",
+        "labelCount": 1,
+        "width": 153,
+        "height": 21,
+        "fontFamily": "Arial",
+        "fontSize": "13.3333px"
+      },
+      "msg": {
+        "tag": "textarea",
+        "type": null,
+        "name": "user_message",
+        "labelCount": 1,
+        "width": 182,
+        "height": 36,
+        "fontFamily": "monospace",
+        "fontSize": "13.3333px"
+      },
+      "submitButtonText": "Send your message"
+    },
+    "submittedBody": "user_name=Ada+Lovelace&user_mail=ada%40example.com&user_message=Hello+from+R18-T005"
+  }
+}
