@@ -1,6 +1,7 @@
 {
   "status": "PASS",
   "url": "/javascript/oojs/tasks/json/json1.html",
+  "failures": [],
   "viewports": {
     "360x800": {
       "hasViewportMeta": true,
@@ -37,7 +38,10 @@
         "scrollWidth": 47,
         "clientWidth": 47
       },
-      "previewText": "The mother cats are called"
+      "previewText": "The mother cats are called",
+      "modifiedPreview": "Modified preview",
+      "resetRestoredCode": true,
+      "pageErrors": []
     },
     "1280x800": {
       "hasViewportMeta": true,
@@ -74,7 +78,10 @@
         "scrollWidth": 47,
         "clientWidth": 47
       },
-      "previewText": "The mother cats are called"
+      "previewText": "The mother cats are called",
+      "modifiedPreview": "Modified preview",
+      "resetRestoredCode": true,
+      "pageErrors": []
     }
   }
 }

@@ -63,7 +63,7 @@ async function launchBrowser() {
   }
 }
 
-async function checkViewport(browser, pageUrl, sampleJson, viewport) {
+async function collectViewportMetrics(browser, pageUrl, sampleJson, viewport) {
   const context = await browser.newContext({ viewport });
   const pageErrors = [];
   try {
@@ -120,43 +120,10 @@ async function checkViewport(browser, pageUrl, sampleJson, viewport) {
       };
     });
 
-    assert.ok(metrics.hasViewportMeta, 'Expected <meta name="viewport"> for responsive layout');
-    assert.ok(
-      metrics.docScrollWidth <= metrics.innerWidth,
-      `Horizontal overflow at ${viewport.width}x${viewport.height}: docScrollWidth=${metrics.docScrollWidth} > innerWidth=${metrics.innerWidth}`
-    );
-    assert.ok(
-      metrics.bodyScrollWidth <= metrics.innerWidth,
-      `Body horizontal overflow at ${viewport.width}x${viewport.height}: bodyScrollWidth=${metrics.bodyScrollWidth} > innerWidth=${metrics.innerWidth}`
-    );
-
-    for (const [name, rect] of [
-      ['.preview', metrics.preview],
-      ['textarea.playable-js', metrics.textarea],
-      ['#reset', metrics.reset],
-    ]) {
-      assert.ok(rect && rect.width > 0 && rect.height > 0, `Expected ${name} to be visible`);
-      assert.ok(
-        rect.left >= 0 && rect.right <= metrics.innerWidth,
-        `Expected ${name} not to clip horizontally at ${viewport.width}x${viewport.height}: left=${rect.left}, right=${rect.right}, innerWidth=${metrics.innerWidth}`
-      );
-    }
-
-    // Content order: .preview -> textarea.playable-js -> #reset
-    assert.ok(
-      metrics.preview.bottom <= metrics.textarea.top + 1,
-      `Expected .preview above textarea: preview.bottom=${metrics.preview.bottom}, textarea.top=${metrics.textarea.top}`
-    );
-    assert.ok(
-      metrics.textarea.bottom <= metrics.reset.top + 1,
-      `Expected textarea above #reset: textarea.bottom=${metrics.textarea.bottom}, reset.top=${metrics.reset.top}`
-    );
-
-    // Verify #reset restores initial playable code and re-renders .preview
+    // Exercise #reset interaction before asserting so all errors/effects are captured
     const originalCode = await page.$eval('textarea.playable-js', (el) => el.value);
     await page.fill('textarea.playable-js', "section.textContent = 'Modified preview';");
     const modifiedPreview = await page.$eval('.preview', (el) => el.textContent.trim());
-    assert.equal(modifiedPreview, 'Modified preview', 'Editing textarea must update .preview');
 
     await page.click('#reset');
     await page.waitForFunction(() => {
@@ -164,9 +131,6 @@ async function checkViewport(browser, pageUrl, sampleJson, viewport) {
       return p && p.textContent.includes('The mother cats are called');
     });
     const restoredCode = await page.$eval('textarea.playable-js', (el) => el.value);
-    assert.equal(restoredCode, originalCode, 'Clicking #reset must restore original starter code');
-
-    assert.deepEqual(pageErrors, [], `Unexpected page errors: ${pageErrors.join('; ')}`);
 
     if (process.env.R18_SCREENSHOT_DIR) {
       await fs.mkdir(process.env.R18_SCREENSHOT_DIR, { recursive: true });
@@ -176,10 +140,52 @@ async function checkViewport(browser, pageUrl, sampleJson, viewport) {
       });
     }
 
-    return metrics;
+    return {
+      ...metrics,
+      modifiedPreview,
+      resetRestoredCode: restoredCode === originalCode,
+      pageErrors,
+    };
   } finally {
     await context.close().catch(() => {});
   }
+}
+
+function assertViewportMetrics(metrics, viewport) {
+  assert.ok(metrics.hasViewportMeta, 'Expected <meta name="viewport"> for responsive layout');
+  assert.ok(
+    metrics.docScrollWidth <= metrics.innerWidth,
+    `Horizontal overflow at ${viewport.width}x${viewport.height}: docScrollWidth=${metrics.docScrollWidth} > innerWidth=${metrics.innerWidth}`
+  );
+  assert.ok(
+    metrics.bodyScrollWidth <= metrics.innerWidth,
+    `Body horizontal overflow at ${viewport.width}x${viewport.height}: bodyScrollWidth=${metrics.bodyScrollWidth} > innerWidth=${metrics.innerWidth}`
+  );
+
+  for (const [name, rect] of [
+    ['.preview', metrics.preview],
+    ['textarea.playable-js', metrics.textarea],
+    ['#reset', metrics.reset],
+  ]) {
+    assert.ok(rect && rect.width > 0 && rect.height > 0, `Expected ${name} to be visible`);
+    assert.ok(
+      rect.left >= 0 && rect.right <= metrics.innerWidth,
+      `Expected ${name} not to clip horizontally at ${viewport.width}x${viewport.height}: left=${rect.left}, right=${rect.right}, innerWidth=${metrics.innerWidth}`
+    );
+  }
+
+  assert.ok(
+    metrics.preview.bottom <= metrics.textarea.top + 1,
+    `Expected .preview above textarea: preview.bottom=${metrics.preview.bottom}, textarea.top=${metrics.textarea.top}`
+  );
+  assert.ok(
+    metrics.textarea.bottom <= metrics.reset.top + 1,
+    `Expected textarea above #reset: textarea.bottom=${metrics.textarea.bottom}, reset.top=${metrics.reset.top}`
+  );
+
+  assert.equal(metrics.modifiedPreview, 'Modified preview', 'Editing textarea must update .preview');
+  assert.equal(metrics.resetRestoredCode, true, 'Clicking #reset must restore original starter code');
+  assert.deepEqual(metrics.pageErrors, [], `Unexpected page errors: ${metrics.pageErrors.join('; ')}`);
 }
 
 async function run() {
@@ -197,10 +203,29 @@ async function run() {
     ];
     const results = {};
     for (const vp of viewports) {
-      results[`${vp.width}x${vp.height}`] = await checkViewport(browser, pageUrl, sampleJson, vp);
+      results[`${vp.width}x${vp.height}`] = await collectViewportMetrics(browser, pageUrl, sampleJson, vp);
     }
 
-    console.log(JSON.stringify({ status: 'PASS', url: TARGET_PATH, viewports: results }, null, 2));
+    const failures = [];
+    for (const vp of viewports) {
+      try {
+        assertViewportMetrics(results[`${vp.width}x${vp.height}`], vp);
+      } catch (err) {
+        failures.push(`${vp.width}x${vp.height}: ${err.message}`);
+      }
+    }
+
+    const report = {
+      status: failures.length === 0 ? 'PASS' : 'FAIL',
+      url: TARGET_PATH,
+      failures,
+      viewports: results,
+    };
+    console.log(JSON.stringify(report, null, 2));
+
+    if (failures.length > 0) {
+      process.exitCode = 1;
+    }
   } finally {
     await browser?.close().catch(() => {});
     await new Promise((resolve) => server.close(resolve));
@@ -208,6 +233,6 @@ async function run() {
 }
 
 run().catch((err) => {
-  console.error('TEST FAILED:', err);
+  console.error('TEST FAILED:', err.message || err);
   process.exitCode = 1;
 });
