@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web font text-rendering companion</title>
+    <link href="https://fonts.googleapis.com/css?family=Lobster|Raleway" rel="stylesheet" type="text/css">
+    <link href="google-font.css" rel="stylesheet" type="text/css">
+    <style>
+      .preview-controls {
+        margin: 1.5rem 0;
+        font-family: 'Raleway', sans-serif;
+        font-size: 1.4rem;
+      }
+      .preview-controls input {
+        width: 100%;
+        max-width: 500px;
+        padding: 0.6rem;
+        font-size: 1.4rem;
+      }
+      #preview-output {
+        padding: 1rem;
+        border: 1px solid #ccc;
+        background: #fafafa;
+        min-height: 2.4rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Web font safe text preview</h1>
+    <div class="preview-controls">
+      <label for="preview-input">Sample text:</label>
+      <input id="preview-input" type="text" placeholder="Type text to preview in Raleway" />
+    </div>
+    <p id="preview-output"></p>
+    <script>
+      (function () {
+        const input = document.getElementById('preview-input');
+        const output = document.getElementById('preview-output');
+        if (!input || !output) return;
+        input.addEventListener('input', function () {
+          output.textContent = input.value;
+        });
+      })();
+    </script>
+  </body>
+</html>
