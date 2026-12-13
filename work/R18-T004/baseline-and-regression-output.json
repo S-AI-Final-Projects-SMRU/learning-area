@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "url": "/html/forms/image-type-xy-coords/index.html",
+  "repeatedFormSubmissions": [
+    {
+      "search": "?x=10&y=10",
+      "xValues": [
+        "10"
+      ],
+      "yValues": [
+        "10"
+      ],
+      "forms": 1,
+      "images": 1
+    },
+    {
+      "search": "?x=25&y=25",
+      "xValues": [
+        "25"
+      ],
+      "yValues": [
+        "25"
+      ],
+      "forms": 1,
+      "images": 1
+    }
+  ],
+  "isolatedHarness": {
+    "badgesAfterDoubleInit": 1,
+    "afterFirstToggle": {
+      "handlerCount": 1,
+      "toggleCount": 1,
+      "badgeText": "active",
+      "outline": "rgb(0, 95, 204) solid 2px",
+      "badges": 1
+    },
+    "afterSecondToggle": {
+      "handlerCount": 2,
+      "toggleCount": 2,
+      "badgeText": "inactive",
+      "outline": "",
+      "badges": 1
+    },
+    "afterCleanup": {
+      "handlerCountAfterClick": 2,
+      "activeTimersCount": 0,
+      "badgesRemaining": 0
+    }
+  }
+}
