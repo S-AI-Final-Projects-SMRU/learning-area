@@ -248,3 +248,19 @@ audio {
 .comment-container li p:nth-child(2) {
   flex: 5;
 }
+
+/* Visible keyboard focus indicator */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+audio:focus-visible,
+audio:focus-within {
+  outline: 3px solid #ffbf47;
+  outline-offset: 2px;
+}
+
+button.show-hide {
+  padding: 0;
+  font-family: 'Open Sans Condensed', sans-serif;
+}

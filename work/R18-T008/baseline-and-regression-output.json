@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "mainPage": {
+    "h1Text": "Hipster ipsum is the best",
+    "h1Font": "Lobster, cursive",
+    "h2Count": 2,
+    "pCount": 5,
+    "pFont": "Raleway, sans-serif",
+    "bodyWidth": 800
+  },
+  "companionPage": {
+    "textContent": "<img src=x onerror=\"window.__xss=true\"><script>window.__xss=true</script>Hello & \"world\"",
+    "childElementCount": 0,
+    "xssExecuted": false,
+    "fontFamily": "Raleway, sans-serif"
+  }
+}

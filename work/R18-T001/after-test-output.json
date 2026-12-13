@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "url": "/accessibility/assessment-start/assessment-files/index.html",
+  "checks": [
+    {
+      "name": "no_positive_tabindex",
+      "passed": true
+    },
+    {
+      "name": "form_labels_associated",
+      "passed": true
+    },
+    {
+      "name": "tab_reaches_show_hide_button",
+      "passed": true
+    },
+    {
+      "name": "keyboard_activate_show_comments",
+      "passed": true
+    },
+    {
+      "name": "keyboard_comment_submission",
+      "passed": true
+    },
+    {
+      "name": "tab_reaches_related_links",
+      "passed": true
+    },
+    {
+      "name": "keyboard_collapse_comments_space",
+      "passed": true
+    },
+    {
+      "name": "no_page_errors",
+      "passed": true
+    }
+  ],
+  "tabOrder": [
+    "a",
+    "a",
+    "a",
+    "a",
+    "input",
+    "input",
+    "audio",
+    "audio",
+    "audio",
+    "audio",
+    "audio",
+    "audio",
+    "button.show-hide"
+  ]
+}

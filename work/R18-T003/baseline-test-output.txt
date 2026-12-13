@@ -1,0 +1,10 @@
+TEST FAILED: page.waitForSelector: Timeout 3000ms exceeded.
+Call log:
+  - waiting for locator('.asset-fallback:not([hidden])') to be visible
+
+    at run (/Users/yuvrajpatel/Desktop/snai final project/learning-area/tests/course/r18-t003.mjs:123:17) {
+  log: [
+    "  - waiting for locator('.asset-fallback:not([hidden])') to be visible"
+  ],
+  name: 'TimeoutError'
+}

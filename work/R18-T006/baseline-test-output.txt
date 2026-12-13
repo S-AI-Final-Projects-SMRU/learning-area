@@ -1,0 +1,12 @@
+TEST FAILED: AssertionError [ERR_ASSERTION]: Expected fallback link inside <video>
+
+false !== true
+
+    at run (file:///Users/yuvrajpatel/Desktop/snai%20final%20project/learning-area/tests/course/r18-t006.mjs:112:12) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

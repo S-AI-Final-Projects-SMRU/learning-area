@@ -1,0 +1,12 @@
+TEST FAILED: AssertionError [ERR_ASSERTION]: Expected #name to have 1 associated <label>
+
+0 !== 1
+
+    at run (file:///Users/yuvrajpatel/Desktop/snai%20final%20project/learning-area/tests/course/r18-t001.mjs:149:12) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

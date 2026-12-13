@@ -1,3 +1,4 @@
+(function() {
 var section = document.querySelector('section');
 var editable = document.querySelector('.editable');
 var textareaJS = document.querySelector('.playable-js');
@@ -23,3 +24,4 @@ reset.addEventListener('click', function () {
 
 textareaJS.addEventListener('input', fillCode);
 window.addEventListener('load', fillCode);
+})();

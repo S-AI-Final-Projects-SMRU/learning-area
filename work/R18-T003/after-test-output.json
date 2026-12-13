@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "url": "/javascript/apis/document-manipulation/dom-example.html",
+  "states": {
+    "healthy": {
+      "imgComplete": true,
+      "imgNaturalWidth": 240,
+      "imgHidden": false,
+      "linkHref": "https://www.mozilla.org/",
+      "linkText": "Mozilla homepage",
+      "fallbackVisible": false
+    },
+    "missingAsset": {
+      "imgNaturalWidth": 0,
+      "imgHidden": true,
+      "fallbackVisible": true,
+      "fallbackRole": "status",
+      "fallbackText": "Image unavailable (dinosaur.png): A red Tyrannosaurus Rex: A two legged dinosaur standing upright like a human, with small arms, and a large head with lots of sharp teeth.\n          Retry image",
+      "hasRetryButton": true,
+      "linkVisible": true
+    },
+    "recovered": {
+      "imgComplete": true,
+      "imgNaturalWidth": 240,
+      "imgHidden": false,
+      "fallbackHidden": true
+    }
+  }
+}
