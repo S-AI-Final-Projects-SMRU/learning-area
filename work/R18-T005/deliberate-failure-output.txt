@@ -1,0 +1,7 @@
+TEST FAILED: Expected values to be strictly equal:
++ actual - expected
+
++ 'Send your message'
+- 'Wrong expected button text'
+
+EXIT_CODE=1
